@@ -1,0 +1,9 @@
+flask
+scikit-learn
+scikit-image
+opencv-python-headless
+joblib
+numpy
+matplotlib
+seaborn
+flask-cors

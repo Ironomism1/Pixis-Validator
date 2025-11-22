@@ -1,0 +1,21 @@
+{
+  "hog_params": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      16,
+      16
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys",
+    "transform_sqrt": true,
+    "feature_vector": true
+  },
+  "models": {
+    "sgd": "sgd_fake_real_model.pkl",
+    "knn": "knn_fake_real_model.pkl",
+    "sgd_fake_real_model_2": "sgd_fake_real_model_2.pkl"
+  }
+}

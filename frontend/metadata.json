@@ -1,0 +1,5 @@
+{
+  "name": "Pixis Grad-CAM UI",
+  "description": "A production-ready visualization tool for Pixis AI models, featuring Grad-CAM heatmaps, model management, and advanced preprocessing controls.",
+  "requestFramePermissions": []
+}
